@@ -1,32 +1,102 @@
 # MyTube TV
 
-Une appli pour regarder YouTube sur une télé **Android TV / Google TV** (ou un boîtier Fire TV) :
-accueil, recherche, abonnements, Shorts, bibliothèque, recherche vocale.
+🇫🇷 [Français](#français) · 🇪🇸 [Español](#español)
 
-## Installer (une seule fois, 5 minutes)
+---
 
-1. Sur la télé, ouvre le **Google Play Store** et installe l’appli gratuite **Downloader** (de AFTVnews).
-2. Ouvre **Downloader**, et dans la case d’adresse tape le code :
+## Français
 
-   ```
-   4994578
-   ```
+Une appli pour regarder YouTube sur une télé **Android TV / Google TV** (Chromecast avec Google TV,
+Google TV Streamer, téléviseur Android) ou un **Fire TV** : accueil, recherche, abonnements, Shorts,
+bibliothèque, recherche vocale. Sans publicité.
 
-   puis **Go**. (Le code remplace l’adresse complète, qui marche aussi :
-   `https://github.com/sabyXperience/MyTube-TV/releases/latest/download/MyTube-TV.apk`)
-3. Si la télé dit qu’elle bloque l’installation, choisis **Paramètres** et autorise **Downloader**
-   à installer des applis (« sources inconnues »), puis fais **Retour**.
-4. Choisis **Installer**, puis **Ouvrir**. MyTube apparaît ensuite dans la liste des applis de la télé.
+### Installer (5 minutes, une seule fois)
 
-Tu peux ensuite supprimer le fichier téléchargé dans Downloader (il te le propose).
+**1. Installer Downloader**
+Sur la télé, ouvre le **Play Store** (ou l’Appstore d’Amazon sur Fire TV) et installe l’appli gratuite **Downloader**.
 
-## Mises à jour
+**2. Passer la télé en mode développeur** (Chromecast / Google TV)
+- **Paramètres** (la roue en haut à droite) → **Système** → **À propos**.
+- Descends jusqu’à **Build de l’OS Android TV** et clique dessus **7 fois de suite**.
+- Le message « Vous êtes maintenant développeur » s’affiche.
 
-Rien à faire : quand une nouvelle version sort, MyTube affiche **Mise à jour disponible** en haut de
-l’accueil (ou dans **Paramètres**, en bas de la colonne de gauche). Choisis **Installer** et confirme.
-Tes abonnements, favoris et historique sont conservés.
+**3. Autoriser Downloader à installer des applis**
+- **Paramètres** → **Applications** → **Sécurité et restrictions** → **Sources inconnues**.
+- Active **Downloader**.
 
-## Bon à savoir
+**4. Installer MyTube**
+- Ouvre **Downloader**, tape le code :
 
-- Tout reste sur ta télé : pas de compte, pas de publicité, rien n’est envoyé ailleurs.
+  ```
+  4994578
+  ```
+
+  puis **Go**.
+- Choisis **Installer**, puis **Ouvrir**. C’est prêt : MyTube est dans tes applis.
+
+💡 Downloader propose ensuite de supprimer le fichier téléchargé : tu peux dire oui.
+
+Si tu ne trouves pas « Sources inconnues » (les menus changent un peu selon les modèles), lance
+directement l’installation depuis Downloader : la télé te proposera d’ouvrir le bon réglage.
+Le code remplace cette adresse, qui marche aussi :
+`https://github.com/sabyXperience/MyTube-TV/releases/latest/download/MyTube-TV.apk`
+
+### Mises à jour
+
+Rien à faire : quand une nouvelle version sort, MyTube affiche **Mise à jour disponible**.
+Choisis **Installer** et confirme. Tes abonnements, favoris et historique sont conservés.
+
+### Bon à savoir
+
+- Tout reste sur ta télé : pas de compte, pas de publicité.
 - Il faut une connexion Internet, comme pour YouTube.
+
+---
+
+## Español
+
+Una aplicación para ver YouTube en un televisor **Android TV / Google TV** (Chromecast con Google TV,
+Google TV Streamer, televisor Android) o un **Fire TV**: inicio, búsqueda, suscripciones, Shorts,
+biblioteca y búsqueda por voz. Sin publicidad.
+
+### Instalar (5 minutos, una sola vez)
+
+**1. Instalar Downloader**
+En el televisor, abre **Google Play Store** (o la Appstore de Amazon en Fire TV) e instala la aplicación gratuita **Downloader**.
+
+**2. Activar el modo desarrollador** (Chromecast / Google TV)
+- **Ajustes** (la rueda arriba a la derecha) → **Sistema** → **Información**.
+- Baja hasta **Compilación del SO de Android TV** y pulsa **7 veces seguidas**.
+- Aparece el mensaje «Ahora eres desarrollador».
+
+**3. Permitir que Downloader instale aplicaciones**
+- **Ajustes** → **Aplicaciones** → **Seguridad y restricciones** → **Fuentes desconocidas**.
+- Activa **Downloader**.
+
+**4. Instalar MyTube**
+- Abre **Downloader**, escribe el código:
+
+  ```
+  4994578
+  ```
+
+  y pulsa **Go**.
+- Elige **Instalar** y luego **Abrir**. ¡Listo! MyTube ya está en tus aplicaciones.
+
+💡 Después, Downloader te propone borrar el archivo descargado: puedes decir que sí.
+
+Si no encuentras «Fuentes desconocidas» (los menús cambian un poco según el modelo), lanza
+directamente la instalación desde Downloader: el televisor te propondrá abrir el ajuste correcto.
+El código sustituye a esta dirección, que también funciona:
+`https://github.com/sabyXperience/MyTube-TV/releases/latest/download/MyTube-TV.apk`
+
+### Actualizaciones
+
+No hay que hacer nada: cuando sale una nueva versión, MyTube muestra **Actualización disponible**
+(la aplicación está en francés: «Mise à jour disponible»). Elige **Installer** y confirma.
+Tus suscripciones, favoritos e historial se conservan.
+
+### Bueno saber
+
+- Todo se queda en tu televisor: sin cuenta y sin publicidad.
+- Hace falta conexión a Internet, como para YouTube.
