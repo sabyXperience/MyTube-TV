@@ -41,6 +41,9 @@ directement l’installation depuis Downloader : la télé te proposera d’ouvr
 Le code remplace cette adresse, qui marche aussi :
 `https://github.com/sabyXperience/MyTube-TV/releases/latest/download/MyTube-TV.apk`
 
+**MyTube ne s’ouvre pas quand tu cliques dessus ?** C’est l’écran d’accueil de Google TV qui n’a pas
+encore pris en compte la nouvelle appli : débranche le Chromecast 10 secondes, rebranche-le, et réessaie.
+
 ### Mises à jour
 
 Rien à faire : quand une nouvelle version sort, MyTube affiche **Mise à jour disponible**.
@@ -89,6 +92,9 @@ Si no encuentras «Fuentes desconocidas» (los menús cambian un poco según el 
 directamente la instalación desde Downloader: el televisor te propondrá abrir el ajuste correcto.
 El código sustituye a esta dirección, que también funciona:
 `https://github.com/sabyXperience/MyTube-TV/releases/latest/download/MyTube-TV.apk`
+
+**¿MyTube no se abre al pulsarla?** Es la pantalla de inicio de Google TV, que todavía no ha tenido
+en cuenta la nueva aplicación: desenchufa el Chromecast 10 segundos, vuelve a enchufarlo e inténtalo de nuevo.
 
 ### Actualizaciones
 
