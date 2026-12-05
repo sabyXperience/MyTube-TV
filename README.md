@@ -6,13 +6,14 @@ accueil, recherche, abonnements, Shorts, bibliothèque, recherche vocale.
 ## Installer (une seule fois, 5 minutes)
 
 1. Sur la télé, ouvre le **Google Play Store** et installe l’appli gratuite **Downloader** (de AFTVnews).
-2. Ouvre **Downloader**, et dans la case d’adresse tape :
+2. Ouvre **Downloader**, et dans la case d’adresse tape le code :
 
    ```
-   https://github.com/sabyXperience/MyTube-TV/releases/latest/download/MyTube-TV.apk
+   4994578
    ```
 
-   puis **Go**.
+   puis **Go**. (Le code remplace l’adresse complète, qui marche aussi :
+   `https://github.com/sabyXperience/MyTube-TV/releases/latest/download/MyTube-TV.apk`)
 3. Si la télé dit qu’elle bloque l’installation, choisis **Paramètres** et autorise **Downloader**
    à installer des applis (« sources inconnues »), puis fais **Retour**.
 4. Choisis **Installer**, puis **Ouvrir**. MyTube apparaît ensuite dans la liste des applis de la télé.
