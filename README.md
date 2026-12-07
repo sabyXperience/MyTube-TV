@@ -53,6 +53,7 @@ Choisis **Installer** et confirme. Tes abonnements, favoris et historique sont c
 
 - Tout reste sur ta télé : pas de compte, pas de publicité.
 - Il faut une connexion Internet, comme pour YouTube.
+- Pour compter les télés qui l'utilisent, MyTube TV envoie toutes les 10 minutes un numéro tiré au hasard, le modèle de la télé et la version de l'appli. Rien d'autre : ni nom, ni vidéos, ni recherches.
 
 ---
 
@@ -106,3 +107,4 @@ Tus suscripciones, favoritos e historial se conservan.
 
 - Todo se queda en tu televisor: sin cuenta y sin publicidad.
 - Hace falta conexión a Internet, como para YouTube.
+- Para contar los televisores que la usan, MyTube TV envía cada 10 minutos un número al azar, el modelo del televisor y la versión de la app. Nada más: ni nombre, ni vídeos, ni búsquedas.
